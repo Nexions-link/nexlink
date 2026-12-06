@@ -13,5 +13,5 @@ assert(html.includes('id="chatForm"')&&html.includes('Публичный дом'
 assert(server.includes("case 'chat':return sendChat(client,msg);"));
 cp.execFileSync(process.execPath,['--check','server.js'],{stdio:'inherit'});
 cp.execFileSync(process.execPath,['--check','public/app.js'],{stdio:'inherit'});
-cp.execFileSync(process.execPath,['--test','tests/game.test.js','tests/server.test.js'],{stdio:'inherit'});
+cp.execFileSync(process.execPath,['v2-integration.cjs'],{stdio:'inherit'});
 console.log('Full game and chat update validated before Render deployment.');
