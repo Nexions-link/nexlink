@@ -40,3 +40,5 @@ require('./v2-art.cjs');
 require('./v2-check.cjs');
 
 console.log('Замки и дороги: исходники распакованы и проверены.');
+require('./neon-patch.cjs');
+require('node:child_process').execFileSync(process.execPath,['neon-integration.cjs'],{stdio:'inherit'});
