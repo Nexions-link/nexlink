@@ -34,5 +34,9 @@ inject(" if(state.status==='playing'&&state.phase==='meeple'&&state.placed){\n  
 fs.writeFileSync(appPath,app);
 console.log('Замки и дороги: обновлены анимации тракторов, машин и строителей.');
 require('./apply-shield.cjs');
+require('./v2-server.cjs');
+require('./v2-ui.cjs');
+require('./v2-art.cjs');
+require('./v2-check.cjs');
 
 console.log('Замки и дороги: исходники распакованы и проверены.');
