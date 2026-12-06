@@ -33,5 +33,6 @@ inject(" if(state.status==='playing'&&state.phase==='meeple'&&state.placed){\n  
   " spriteAnimation.paint(ctx,state.board,state.players,performance.now(),s,(x,y)=>coords(x,y));\n if(spriteAnimation.hasActors(state.board)&&!document.hidden) setTimeout(scheduleDraw,60);\n if(state.status==='playing'&&state.phase==='meeple'&&state.placed){\n   const p=state.board.find");
 fs.writeFileSync(appPath,app);
 console.log('Замки и дороги: обновлены анимации тракторов, машин и строителей.');
+require('./apply-shield.cjs');
 
 console.log('Замки и дороги: исходники распакованы и проверены.');
