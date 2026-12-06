@@ -34,7 +34,7 @@ async function client(){
   assert.equal(seen.entry.text,'Привет из чата');
   await pause(1100);
   b.send({type:'chat',text:'  тест <script>alert(1)</script>  '});
-  const reply=await a.take('chat');
+  const reply=await a.take('chat',m=>m.entry.name==='Борис');
   assert.equal(reply.entry.name,'Борис');
   assert.equal(reply.entry.text,'тест <script>alert(1)</script>');
   await pause(100);
