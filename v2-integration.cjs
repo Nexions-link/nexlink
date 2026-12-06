@@ -41,7 +41,7 @@ async function client(){
   b.ws.close();
   await pause(100);
   const c=await client();
-  c.send({type:'join',room,name:'Борис',token:(await b.take('joined',()=>true).catch(()=>({token:null}))).token});
+  c.send({type:'join',room,name:'Борис'});
   // A lobby rejoin without token creates a new participant; chat still has room history.
   const jr=await c.take('joined');
   assert.equal(jr.room,room);
